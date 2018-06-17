@@ -1,5 +1,3 @@
-# Developing locally
-
 NOTE: These instructions are for TJI team members. If you are not a part of TJI and want to use or contribute to our code, [contact us](http://texasjusticeinitiative.org/contact/) and we'll help you get set up.
 
 ### 1. Install these things 
