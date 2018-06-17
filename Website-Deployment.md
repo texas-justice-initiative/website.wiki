@@ -12,7 +12,7 @@ git remote add staging tji-staging:git/website.git
 ```
 NOTE: It's recommended that you set up an [ssh config file](https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) so you can literally use `tji` or `tji-staging` as above. However, sans-config file, replace that part with user@ip as you would for any other SSH connection.
 
-If you SSH into either server, you'll see a `git/website.git` folder with the bare git repo (just refs, no files). Check out `hooks/post-receive` to see the code that's run when a new ref is received.
+If you SSH into either server, you'll see a `git/website.git` folder with the bare git repo (just refs, no files). Peek at `hooks/post-receive` to see the code that's run when a new ref is received.
 
 ### 4. Deploy, e.g.
 ```
