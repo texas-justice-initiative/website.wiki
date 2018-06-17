@@ -26,7 +26,7 @@ The server is based on two docker containers -- one for the wordpress server, on
      ports:
        - "3307:3306"
 ```
-- The above will set http://localhost:3307 to point to the database port (3306) on the database container
+- The above will set http://localhost:3307 to point to the database port (3306) on the database container. You can use any open port instead of 3307 if you like.
 - Change the exposed port of the wordpress server from 80 to something else, since 80 is a privileged port and takes extra work to get your machine to let you run stuff on. So under `wordpress` change:
 ```
      ports:
@@ -40,10 +40,10 @@ to something like
 - Now, http://localhost:8080 will point to the wordpress server (running on port 80 of the wordpress container)
 
 ### 6. `docker-compose up`
-If you open your browser to localhost:8080 and you should see the website!
+If you open your browser to localhost:8080 you should see the website!
 
 ### 7. Tweak database
-However... all the links will be broken. We have one more step to fix this -- editing the database slightly. We need to change two rows in the `wp_options` table -- `siteurl` and `home` need to have an option_value of `http://localhost:8080/` (or whatever port you used). If you know how to do this on your own, go for it. If you need them, instructions to do it with SequelPro below:
+However... all the links will be broken. We have one more step to fix this -- editing the database slightly. We need to change two rows in the `wp_options` table -- `siteurl` and `home` need to have an option_value of `http://localhost:8080/` (or whatever port you used). If you know how to do this on your own, go for it. If you need them, instructions to do it with SequelPro are below:
 - Open SequelPro
 - Click the '+' button in the bottom left to create a new, saveable connection
 - Give it a name, e.g. TJI
@@ -68,7 +68,7 @@ Open http://localhost:8080 and behold! (Note: your may have to hard-refresh your
 
 ### 9. Get ready to GitHub
 
-You just copied the code from the server, but you want to be using the code from this repo to develop your changes. This repo represents the `/root/tji/www/html/wp-content/themes/tji/` subfolder of the full install. So you want to remove that from the files you just copied, and clone this repo instead. E.g.
+You just copied the code from the server, but you want to be using the code from this repo to develop your changes. This repo represents the `/root/tji/www/html/wp-content/themes/tji/` subfolder of the full install. So you want to remove that from the files you just copied, and clone this repo to take its place. E.g.
 ```
 cd root/tji/www/html/wp-content/themes/
 rm -rf tji
