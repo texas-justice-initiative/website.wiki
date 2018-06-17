@@ -5,15 +5,18 @@ NOTE: These instructions are for TJI team members. If you are not a part of TJI 
 - [docker compose](https://docs.docker.com/compose/install/)
 - mysql database viewer, e.g. [Sequel Pro](https://sequelpro.com/download)
 
-### 2. You'll need SSH access to the server. Ping `#general` on Slack to help you get set up (authorized_keys).
+### 2. You'll need SSH access to the server.
+
+Ping `#development` on Slack to help you get set up (authorized_keys).
 
 ### 3. Copy the whole wordpress site to your local machine from staging or prod
 - Recommend using [SCP](https://linuxacademy.com/blog/linux/ssh-and-scp-howto-tips-tricks/). This command should do the trick:
 ```
 scp -r root@ip.of.our.server:/root/tji/ your_local_directory
 ```
+- This will include the full database by default, so you don't need to initialize anything.
 
-### 4. `cd` into the `root/tji/` subdirectory of what you just copied over
+### 4. `cd your_local_directory/root/tji/`
 
 ### 5. The server is based on two docker containers -- one for the wordpress server, one for the database (mysql). We use docker-compose to start and connect these two. Locally, you'll need to edit `docker-compose.yml` to change a few things:
 - Expose a port on the database so you can access it by adding these lines to the `db` section (under, say, `volumes`):
