@@ -18,5 +18,5 @@ If you SSH into either server, you'll see a `git/website.git` folder with the ba
 ```
 git push staging master
 ```
-Note that only 'master' can be deployed to prod, while any branch can be deployed to staging.
-Also note: your code needs to *change* something in order for the appropriate git hook to run. That is, there needs to be a new commit, a new ref, to trigger the post-receive hook. If you're clever with git maybe you can fix this for the team going forward, but for now it's simply something to be aware of. 
+* Note: only 'master' can be deployed to prod, while any branch can be deployed to staging.
+* Also note: your code needs to *change* something in order for the appropriate git hook to run. That is, there needs to be a new commit, a new ref, to trigger the post-receive hook. If you're clever with git maybe you can fix this for the team going forward, but for now it's simply something to be aware of. 
