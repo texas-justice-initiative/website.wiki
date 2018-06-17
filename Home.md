@@ -1,3 +1,3 @@
 ## Resources for TJI website developers
-* [Local development](LocalDevelopment)
-* [Deploying to staging/prod](WebsiteDeployment)
+* [Local development](Developing-Locally)
+* [Deploying to staging/prod](Website-Deployment)
