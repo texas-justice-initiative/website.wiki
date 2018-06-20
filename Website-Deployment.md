@@ -7,10 +7,10 @@ Hit up `#development` in Slack if you don't.
 
 ### 3. Set up the appropriate git remotes
 ```
-git remote add prod tji:git/website.git
-git remote add staging tji-staging:git/website.git
+git remote add prod user@ip.of.our.prod.server/website.git
+git remote add staging user@ip.of.our.staging.server:git/website.git
 ```
-NOTE: It's recommended that you set up an [ssh config file](https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) so you can literally use `tji` or `tji-staging` as above. However, sans-config file, replace that part with user@ip as you would for any other SSH connection.
+- Pro tip: skip all the root@ip nonsense, and set up an [SSH config file](https://github.com/texas-justice-initiative/website/wiki/Tips-And-Tricks#set-up-an-ssh-config-file)! Then you can just type `git remote add prod tji/website.git` etc
 
 If you SSH into either server, you'll see a `git/website.git` folder with the bare git repo (just refs, no files). Peek at `git/website.git/hooks/post-receive` to see the code that's run when a new ref is received.
 
