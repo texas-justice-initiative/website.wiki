@@ -15,6 +15,7 @@ Ping `#development` on Slack to help you get set up (authorized_keys).
 scp -r root@ip.of.staging.server:/root/tji/ your_local_directory
 ```
 - This will include the full database by default, so you don't need to initialize anything.
+- Pro tip: skip all the root@ip nonsense, and set up an [SSH config file](https://github.com/texas-justice-initiative/website/wiki/Tips-And-Tricks#set-up-an-ssh-config-file)! Then you can just type `scp -r tji:/root...`
 
 ### 4. `cd your_local_directory/root/tji/`
 
