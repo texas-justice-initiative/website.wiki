@@ -9,10 +9,10 @@ NOTE: These instructions are for TJI team members. If you are not a part of TJI 
 
 Ping `#development` on Slack to help you get set up (authorized_keys).
 
-### 3. Copy the whole wordpress site to your local machine from staging or prod
+### 3. Copy the whole wordpress site to your local machine from staging
 - Recommend using [SCP](https://linuxacademy.com/blog/linux/ssh-and-scp-howto-tips-tricks/). This command should do the trick:
 ```
-scp -r root@ip.of.our.server:/root/tji/ your_local_directory
+scp -r root@ip.of.staging.server:/root/tji/ your_local_directory
 ```
 - This will include the full database by default, so you don't need to initialize anything.
 
