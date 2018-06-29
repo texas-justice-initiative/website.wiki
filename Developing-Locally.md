@@ -81,8 +81,12 @@ cd tji
 ### 10. Now you can `git branch/merge/push/pull/twerk` as usual
 
 ### 11. Sass compilation
-From the top-level directory (one directory up from the sass directory), you'll run: 
+To generate the [style.css](/style.css) and [style.css.map](/style.css.map) that will update site styles, you'll need to have sass compile the .scss files in the sass folder. From the top-level directory (one directory up from the sass directory), you'll run: 
 
 ```sass sass:.``` 
 
-This will auto-generate the [style.css](/style.css) and [style.css.map](/style.css.map) within the directory that you've run your command. These files will be checked into github.
+To have Sass be continuously watching for changes to styles and rebuilding your style.css and it's corresponding css map, you can run
+
+```sass --watch sass:.```
+
+Both style.css and style.css.map files will be checked into github.
