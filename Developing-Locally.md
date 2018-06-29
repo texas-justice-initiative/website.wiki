@@ -4,6 +4,7 @@ NOTE: These instructions are for TJI team members. If you are not a part of TJI 
 - [docker](https://www.docker.com/community-edition#/download)
 - [docker compose](https://docs.docker.com/compose/install/)
 - mysql database viewer, e.g. [Sequel Pro](https://sequelpro.com/download)
+- [sass compiler](https://sass-lang.com/install). You'll want to install Sass globally.
 
 ### 2. You'll need SSH access to the server.
 
@@ -78,3 +79,10 @@ cd tji
 ```
 
 ### 10. Now you can `git branch/merge/push/pull/twerk` as usual
+
+### 11. Sass compilation
+From the top-level directory (one directory up from the sass directory), you'll run: 
+
+```sass sass:.``` 
+
+This will auto-generate the [style.css](/style.css) and [style.css.map](/style.css.map) within the directory that you've run your command. These files will be checked into github.
