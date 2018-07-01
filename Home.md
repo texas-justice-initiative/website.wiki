@@ -1,4 +1,18 @@
 # NOTE: THIS IS A PUBLIC REPOSITORY - NO PASSWORDS OR SENSITIVE INFORMATION
+
+This is a one-stop place to find all documentation and information about TJI. It's a work in progress, and currently focuses more on technical components of our work, but it's a living document that should perpetually evolve.
+
+## Website Workflow
+* The TJI [website](http://www.texasjusticeinitiative.org) is a technical product like any other.
+* Our work is organized in _releases_, and we work from one release to the next.
+* Each release has a matching github [project](https://github.com/texas-justice-initiative/website/projects) which lists what will be accomplished and tracks progress. The title of the project should have the intended release date.
+* Every task (technical or not) to be accomplished is represented in a github [issue](https://github.com/texas-justice-initiative/website/issues) and attached to the project board for the appropriate release.
+* Every developer who changes code must have another developer _review_ it before merging with master. This is an industry-standard software development practice. When using git and github, this is done by putting your work on a separate branch, pushing that branch to github, and creating a [pull request](https://github.com/texas-justice-initiative/website/pulls). You then assign one or more reviewers to comment, go back and forth to make changes until reviewers are satisfied (they click "approve"), and only then merge with the master branch.
+
+## Weekly meetings
+* A github Issue should be created for each weekly meeting for people to write items they'd like to discuss.
+* In addition, the current release's project board will be reviewed.
+
 ## Resources for TJI website developers
 * [Local development](Developing-Locally)
 * [Deploying to staging/prod](Website-Deployment)
