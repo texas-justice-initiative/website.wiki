@@ -9,7 +9,7 @@ This is a one-stop place to find all documentation and information about TJI. It
 * Generally, our work is organized in _milestones_, which is basically a plan to release X, Y, and Z things on D date. Issues can be added to milestones (see right hand panel on any issue's page), then we can just look at the milestone and see all the work we plan to get done by D date.
 
 ## Weekly meetings
-* A github Issue should be created for each weekly meeting for people to write items they'd like to discuss.
+* A github Issue should be created for each weekly meeting for people to write items they'd like to discuss. This issue should have the [`meeting agenda`](https://github.com/texas-justice-initiative/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22meeting+agenda%22) label attached.
 * We should also discuss each new github issue that has been created since the last meeting. If it makes sense, we'll add it to a milestone and assign a person to work on it.
 
 ## Resources for TJI website developers
