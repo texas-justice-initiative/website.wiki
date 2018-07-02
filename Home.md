@@ -10,7 +10,7 @@ This is a one-stop place to find all documentation and information about TJI. It
 
 ## Weekly meetings
 * A github Issue should be created for each weekly meeting for people to write items they'd like to discuss.
-* In addition, the current release's project board will be reviewed.
+* We should also discuss each new github issue that has been created since the last meeting. If it makes sense, we'll add it to a milestone and assign a person to work on it.
 
 ## Resources for TJI website developers
 * [Local development](Developing-Locally)
