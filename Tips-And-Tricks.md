@@ -1,3 +1,9 @@
+## Get the hang of git, branching, etc
+
+[This resource page](https://try.github.io/) from github is helpful, but two of its links are particularly useful for learning:
+* [Learn Git Branching](https://learngitbranching.js.org/) -- a javascript game to help you grasp branches, refs, commits, rebasing, etc.
+* [Visualizing Git](http://git-school.github.io/visualizing-git/) -- a sandbox for tinkering with a fake git tree to better understand the above concepts.
+
 ## Set up an SSH-config file
 
 - Are you tired of typing some crap like `ssh -i ~/.ssh/digital_ocean.pub root@123.456.789.123` every time you want to SSH into our server?
