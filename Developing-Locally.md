@@ -81,8 +81,8 @@ cd tji
 ### 10. Now you can `git branch/merge/push/pull/twerk` as usual
 
 ### 11. Sass compilation
-To generate the [style.css](https://github.com/texas-justice-initiative/website/blob/master/style.css) and [style.css.map](/https://github.com/texas-justice-initiative/website/blob/master/style.css.map) that will update site styles, you'll need to have sass compile the .scss files in the sass folder. From the top-level directory (one directory up from the sass directory), you'll run: 
+To generate the [style.css](https://github.com/texas-justice-initiative/website/blob/master/style.css) and [style.css.map](/https://github.com/texas-justice-initiative/website/blob/master/style.css.map) that will update site styles, you'll need to have sass compile and compress the .scss files from the sass folder. From the top-level directory (one directory up from the sass directory), you'll run: 
 
-```sass sass/style.scss:style.css```
+```sass -s compressed sass/style.scss:style.css```
 
 Both style.css and style.css.map files will be checked into github.
