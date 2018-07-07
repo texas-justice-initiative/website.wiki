@@ -83,10 +83,6 @@ cd tji
 ### 11. Sass compilation
 To generate the [style.css](/style.css) and [style.css.map](/style.css.map) that will update site styles, you'll need to have sass compile the .scss files in the sass folder. From the top-level directory (one directory up from the sass directory), you'll run: 
 
-```sass sass:.``` 
-
-To have Sass be continuously watching for changes to styles and rebuilding your style.css and it's corresponding css map, you can run
-
-```sass --watch sass:.```
+```sass sass/style.scss:style.css```
 
 Both style.css and style.css.map files will be checked into github.
