@@ -17,6 +17,9 @@ This is a one-stop place to find all documentation and information about TJI. It
 * [Deploying to staging/prod](Website-Deployment)
 * [Developer tips and tricks](Tips-And-Tricks)
 
+## Styling 
+* Please follow [BEM guidelines](http://getbem.com/naming/) 
+
 ## Our many tools
 * Github repositories
   * `website` (this one) - actual TJI website code, running on our webserver
