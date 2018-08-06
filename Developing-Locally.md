@@ -83,6 +83,6 @@ cd tji
 ### 11. Sass compilation
 To generate the [style.css](https://github.com/texas-justice-initiative/website/blob/master/style.css) and [style.css.map](/https://github.com/texas-justice-initiative/website/blob/master/style.css.map) that will update site styles, you'll need to have sass compile and compress the .scss files from the sass folder. From the top-level directory (one directory up from the sass directory), you'll run: 
 
-```sass -s compressed sass/style.scss:style.css```
+```sass --style compressed sass/style.scss:style.css```
 
 Both style.css and style.css.map files will be checked into github.
