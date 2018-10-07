@@ -16,7 +16,7 @@ This is a one-stop place to find all documentation and information about TJI. It
 * [Local development](Developing-Locally)
 * [Deploying to staging/prod](Website-Deployment)
 * [Developer tips and tricks](Tips-And-Tricks)
-* [Our data pipeline](Data-Pipeline)
+* [Our data processing pipeline](https://github.com/texas-justice-initiative/data-processing/blob/master/README.md)
 
 ## Styling 
 * Please follow [BEM guidelines](http://getbem.com/naming/) 
