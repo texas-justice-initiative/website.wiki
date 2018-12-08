@@ -1,4 +1,4 @@
-After making changes to Jupyter notebook or automation scripts, getting them approved, and merging into master, you should make sure that the cronjob picks up your changes.
+After making changes to a Jupyter notebook or automation scripts, getting them approved, and merging into master, you should make sure that the cronjob picks up your changes.
 
 ### How to deploy to EC2
 
