@@ -27,6 +27,7 @@ This is a one-stop place to find all documentation and information about TJI. It
   * [`website`](https://github.com/texas-justice-initiative/website) (this one) - actual TJI website code, running on our webserver
   * [`analysis`](https://github.com/texas-justice-initiative/analysis) - data science laboratory - conduct and store all data analyses
   * [`data-processing`](https://github.com/texas-justice-initiative/data-processing) - data fetching and cleaning code
+  * [`mapping`](https://github.com/texas-justice-initiative/mapping) - central repo for core mapping activities
 * Amazon Web Services
   * Login at: https://773144669141.signin.aws.amazon.com/console
   * Ask [Dashiel](https://github.com/laconc) or [Everett](https://github.com/wetchler) to create a login for you.
